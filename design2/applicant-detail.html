@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Detail - Corporate Elegance | ATS</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="detail.css">
+</head>
+
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav class="nav">
+        <div class="logo">日本語<span>Academy</span></div>
+        <div class="nav-links">
+            <a href="applicant-form.html">Apply</a>
+            <a href="admin-dashboard.html" class="active">Admin</a>
+            <a href="../index.html">Templates</a>
+        </div>
+    </nav>
+
+    <main class="detail-page">
+        <a href="admin-dashboard.html" class="breadcrumb">← Back to Applicants</a>
+
+        <div class="detail-layout">
+            <!-- Left Panel -->
+            <aside class="side-panel">
+                <div class="profile-card">
+                    <div class="profile-avatar">TY</div>
+                    <h2>Tanaka Yuki</h2>
+                    <p>tanaka.yuki@email.com</p>
+                    <span class="status new">New Application</span>
+                </div>
+
+                <div class="quick-stats">
+                    <div class="qs-item"><span class="qs-num">5</span><span class="qs-label">Years Exp</span></div>
+                    <div class="qs-item"><span class="qs-num">N2</span><span class="qs-label">Target</span></div>
+                    <div class="qs-item"><span class="qs-num">Jan 8</span><span class="qs-label">Applied</span></div>
+                </div>
+
+                <div class="status-update">
+                    <label>Update Status</label>
+                    <select class="form-control">
+                        <option selected>New</option>
+                        <option>Under Review</option>
+                        <option>Shortlisted</option>
+                        <option>Rejected</option>
+                    </select>
+                    <button class="btn-save">Save Status</button>
+                </div>
+
+                <div class="quick-actions">
+                    <button class="action-btn btn-email">📧 Send Email</button>
+                    <!-- <button class="action-btn btn-schedule">📅 Schedule Interview</button> -->
+                    <button class="action-btn danger">🗑️ Delete</button>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="main-content">
+                <section class="info-section">
+                    <h3>Personal Information</h3>
+                    <div class="info-grid">
+                        <div class="info-box"><span class="label">Full Name</span><span class="value">Tanaka Yuki</span>
+                        </div>
+                        <div class="info-box"><span class="label">Date of Birth</span><span class="value">March 15,
+                                1995</span></div>
+                        <div class="info-box"><span class="label">Email Address</span><span
+                                class="value">tanaka.yuki@email.com</span></div>
+                        <div class="info-box"><span class="label">Application Date</span><span class="value">January 8,
+                                2026</span></div>
+                    </div>
+                </section>
+
+                <section class="info-section">
+                    <h3>Education & Experience</h3>
+                    <div class="info-grid">
+                        <div class="info-box"><span class="label">Highest Degree</span><span class="value">Master's in
+                                Computer Science</span></div>
+                        <div class="info-box"><span class="label">Years of Experience</span><span class="value">5
+                                years</span></div>
+                        <div class="info-box highlight"><span class="label">Preferred Course</span><span
+                                class="value">JLPT N2 - Upper Intermediate</span></div>
+                    </div>
+                </section>
+
+                <section class="info-section">
+                    <h3>Resume / CV</h3>
+                    <div class="document-card">
+                        <div class="doc-preview">
+                            <span class="doc-icon">📄</span>
+                            <div class="doc-meta">
+                                <strong>Tanaka_Yuki_Resume.pdf</strong>
+                                <span>2.4 MB • Uploaded Jan 8, 2026</span>
+                            </div>
+                        </div>
+                        <div class="doc-buttons">
+                            <button class="btn-outline">👁️ Preview</button>
+                            <button class="btn-primary">⬇️ Download</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="info-section">
+                    <h3>Additional Comments</h3>
+                    <div class="comment-box">
+                        <p>I have been learning Japanese for 2 years through self-study and online courses. I am very
+                            motivated to improve my language skills as I plan to relocate to Tokyo for work within the
+                            next year. My goal is to achieve JLPT N2 certification to meet the language requirements for
+                            my target position.</p>
+                    </div>
+                </section>
+
+                <div class="bottom-actions">
+                    <button class="btn-secondary">← Previous</button>
+                    <button class="btn-approve">✓ Approve & Shortlist</button>
+                    <button class="btn-secondary">Next →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Templates</a>
+</body>
+
+</html>

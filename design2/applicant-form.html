@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now - Corporate Elegance | ATS</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav class="nav">
+        <div class="logo">日本語<span>Academy</span></div>
+        <div class="nav-links">
+            <a href="#" class="active">Apply</a>
+            <a href="admin-dashboard.html">Admin</a>
+            <a href="../index.html">Templates</a>
+        </div>
+    </nav>
+
+    <main class="main">
+        <div class="form-wrapper">
+            <aside class="form-sidebar">
+                <div class="sidebar-content">
+                    <h2>Begin Your Journey</h2>
+                    <p>Join thousands of students mastering the Japanese language with our expert-led courses.</p>
+                    <div class="features">
+                        <div class="feature"><span class="check">✓</span> Expert Native Teachers</div>
+                        <div class="feature"><span class="check">✓</span> Flexible Learning</div>
+                        <div class="feature"><span class="check">✓</span> JLPT Preparation</div>
+                        <div class="feature"><span class="check">✓</span> Career Opportunities</div>
+                    </div>
+                    <div class="testimonial">
+                        <p>"This program changed my career. I achieved N2 in just 8 months!"</p>
+                        <div class="author">— Suzuki K., Software Engineer</div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="form-container">
+                <div class="form-header">
+                    <h1>Application Form</h1>
+                    <div class="steps">
+                        <div class="step completed"><span>1</span> Account</div>
+                        <div class="step active"><span>2</span> Details</div>
+                        <div class="step"><span>3</span> Review</div>
+                    </div>
+                </div>
+
+                <form id="applicationForm" class="form-card">
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name <span class="required">*</span></label>
+                                <input type="text" class="form-control" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>Date of Birth <span class="required">*</span></label>
+                                <input type="date" class="form-control">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address <span class="required">*</span></label>
+                            <input type="email" class="form-control" placeholder="your.email@example.com">
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Education & Experience</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Highest Degree <span class="required">*</span></label>
+                                <select class="form-control">
+                                    <option value="">Select your degree</option>
+                                    <option>High School</option>
+                                    <option>Associate's Degree</option>
+                                    <option>Bachelor's Degree</option>
+                                    <option>Master's Degree</option>
+                                    <option>Doctorate</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Years of Experience <span class="required">*</span></label>
+                                <input type="number" class="form-control" placeholder="0" min="0">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Preferred Course <span class="required">*</span></label>
+                            <div class="course-options">
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="n5">
+                                    <span class="option-card"><strong>N5</strong><small>Beginner</small></span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="n4">
+                                    <span class="option-card"><strong>N4</strong><small>Elementary</small></span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="n3">
+                                    <span class="option-card"><strong>N3</strong><small>Intermediate</small></span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="n2">
+                                    <span class="option-card"><strong>N2</strong><small>Advanced</small></span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="n1">
+                                    <span class="option-card"><strong>N1</strong><small>Expert</small></span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="business">
+                                    <span class="option-card"><strong>BIZ</strong><small>Business</small></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Resume Upload</h3>
+                        <div class="file-upload" id="fileUpload">
+                            <input type="file" accept=".pdf,.doc,.docx">
+                            <div class="upload-content">
+                                <div class="upload-icon">📁</div>
+                                <div class="upload-text">
+                                    <strong>Click to upload</strong> or drag and drop
+                                    <small>PDF, DOC up to 10MB</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Additional Comments</h3>
+                        <textarea class="form-control" rows="4"
+                            placeholder="Share your motivation and goals..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn-back">← Back</button>
+                        <button type="submit" class="btn-submit">Submit Application →</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Templates</a>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

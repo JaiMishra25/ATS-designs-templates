@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now | Elegance Academy</title>
+    <meta name="description" content="Begin your journey with Elegance Academy - Apply for our prestigious programs">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Source+Sans+Pro:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Decorative Background -->
+    <div class="bg-decor">
+        <div class="decor-circle decor-1"></div>
+        <div class="decor-circle decor-2"></div>
+        <div class="decor-circle decor-3"></div>
+        <div class="decor-line line-1"></div>
+        <div class="decor-line line-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="logo">
+            <span class="logo-mark">E</span>
+            Elegance Academy
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#" class="active">Apply</a>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="decorative-line"></div>
+            <h1>Application Form</h1>
+            <p>Take the first step towards excellence. Complete your application to join our distinguished community of
+                learners.</p>
+        </div>
+
+        <!-- Steps Indicator -->
+        <div class="steps-indicator">
+            <div class="step-item active">
+                <div class="step-num">1</div>
+                <span class="step-label">Personal Details</span>
+            </div>
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <span class="step-label">Program Selection</span>
+            </div>
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <span class="step-label">Final Review</span>
+            </div>
+        </div>
+
+        <!-- Application Form -->
+        <form class="form-card">
+            <!-- Personal Information -->
+            <div class="form-section">
+                <div class="section-heading">
+                    <div class="section-icon">👤</div>
+                    <h3>Personal Information</h3>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>First Name <span class="req">*</span></label>
+                        <input type="text" class="form-input" placeholder="Your first name">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name <span class="req">*</span></label>
+                        <input type="text" class="form-input" placeholder="Your last name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address <span class="req">*</span></label>
+                        <input type="email" class="form-input" placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number <span class="req">*</span></label>
+                        <input type="tel" class="form-input" placeholder="+1 (555) 000-0000">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Academic Background -->
+            <div class="form-section">
+                <div class="section-heading">
+                    <div class="section-icon">🎓</div>
+                    <h3>Academic Background</h3>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Highest Qualification <span class="req">*</span></label>
+                        <select class="form-input">
+                            <option value="">Select your qualification</option>
+                            <option>High School Diploma</option>
+                            <option>Associate's Degree</option>
+                            <option>Bachelor's Degree</option>
+                            <option>Master's Degree</option>
+                            <option>Doctorate (Ph.D.)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Years of Experience</label>
+                        <select class="form-input">
+                            <option value="">Select experience level</option>
+                            <option>Fresh Graduate</option>
+                            <option>1-2 years</option>
+                            <option>3-5 years</option>
+                            <option>5-10 years</option>
+                            <option>10+ years</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Program Selection -->
+            <div class="form-section">
+                <div class="section-heading">
+                    <div class="section-icon">📚</div>
+                    <h3>Select Your Program</h3>
+                </div>
+                <div class="course-options">
+                    <label class="course-option">
+                        <input type="radio" name="course" value="B.Tech">
+                        <span class="course-pill">B.Tech</span>
+                    </label>
+                    <label class="course-option">
+                        <input type="radio" name="course" value="M.Tech">
+                        <span class="course-pill">M.Tech</span>
+                    </label>
+                    <label class="course-option">
+                        <input type="radio" name="course" value="BCA">
+                        <span class="course-pill">BCA</span>
+                    </label>
+                    <label class="course-option">
+                        <input type="radio" name="course" value="MCA">
+                        <span class="course-pill">MCA</span>
+                    </label>
+                    <label class="course-option">
+                        <input type="radio" name="course" value="MBA">
+                        <span class="course-pill">MBA</span>
+                    </label>
+                    <label class="course-option">
+                        <input type="radio" name="course" value="Ph.D">
+                        <span class="course-pill">Ph.D</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Resume Upload -->
+            <div class="form-section">
+                <div class="section-heading">
+                    <div class="section-icon">📄</div>
+                    <h3>Upload Your Resume</h3>
+                </div>
+                <div class="upload-zone">
+                    <input type="file" accept=".pdf,.doc,.docx">
+                    <div class="upload-icon">📤</div>
+                    <h4><span class="highlight">Click to upload</span> or drag and drop</h4>
+                    <p>PDF, DOC, or DOCX (max 10MB)</p>
+                </div>
+            </div>
+
+            <!-- Personal Statement -->
+            <div class="form-section">
+                <div class="section-heading">
+                    <div class="section-icon">✍️</div>
+                    <h3>Personal Statement</h3>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <textarea class="form-input textarea"
+                            placeholder="Tell us about your aspirations, achievements, and why you wish to join Elegance Academy..."></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Footer -->
+            <div class="form-footer">
+                <label class="terms">
+                    <input type="checkbox">
+                    I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+                </label>
+                <button type="submit" class="btn-submit">Submit Application</button>
+            </div>
+        </form>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Designs</a>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

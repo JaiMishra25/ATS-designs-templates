@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now - Glassmorphism Aurora | ATS</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="bg-animation">
+        <div class="aurora"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <nav class="nav">
+        <div class="logo">JapanEdu ATS</div>
+        <div class="nav-links">
+            <a href="#" class="active">Apply</a>
+            <a href="admin-dashboard.html">Admin</a>
+            <a href="../index.html">Templates</a>
+        </div>
+    </nav>
+
+    <main class="main">
+        <div class="form-container">
+            <div class="form-header">
+                <h1>Join Our Program</h1>
+                <p>Start your Japanese language learning journey. Complete the form below to apply.</p>
+            </div>
+
+            <div class="progress-indicator">
+                <div class="progress-step completed">
+                    <div class="progress-circle">✓</div><span>Account</span>
+                </div>
+                <div class="progress-step active">
+                    <div class="progress-circle">2</div><span>Application</span>
+                </div>
+                <div class="progress-step">
+                    <div class="progress-circle">3</div><span>Documents</span>
+                </div>
+                <div class="progress-step">
+                    <div class="progress-circle">4</div><span>Review</span>
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <form id="applicationForm">
+                    <div class="form-section">
+                        <h3 class="section-title">Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name <span class="required">*</span></label>
+                                <input type="text" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Date of Birth <span class="required">*</span></label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address <span class="required">*</span></label>
+                            <input type="email" class="form-control" placeholder="your.email@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="section-title">Academic & Professional Background</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Highest Degree <span class="required">*</span></label>
+                                <select class="form-control" required>
+                                    <option value="">Select your degree</option>
+                                    <option>High School</option>
+                                    <option>Associate's Degree</option>
+                                    <option>Bachelor's Degree</option>
+                                    <option>Master's Degree</option>
+                                    <option>Doctorate</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Years of Experience <span class="required">*</span></label>
+                                <input type="number" class="form-control" placeholder="0" min="0" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="section-title">Course Selection</h3>
+                        <div class="form-group">
+                            <label>Preferred Japanese Course <span class="required">*</span></label>
+                            <select class="form-control" required>
+                                <option value="">Select a course</option>
+                                <option>JLPT N5 - Beginner</option>
+                                <option>JLPT N4 - Elementary</option>
+                                <option>JLPT N3 - Intermediate</option>
+                                <option>JLPT N2 - Upper Intermediate</option>
+                                <option>JLPT N1 - Advanced</option>
+                                <option>Business Japanese</option>
+                                <option>Conversational Japanese</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="section-title">Resume / CV Upload</h3>
+                        <div class="file-upload" id="fileUpload">
+                            <input type="file" accept=".pdf,.doc,.docx" required>
+                            <div class="file-upload-icon">📄</div>
+                            <div class="file-upload-text">
+                                <h4>Drag & Drop your CV here</h4>
+                                <p>or <span class="highlight">browse files</span> (PDF, DOC - Max 10MB)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="section-title">Additional Information</h3>
+                        <div class="form-group">
+                            <label>Comments / Notes</label>
+                            <textarea class="form-control" placeholder="Tell us about your motivation..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="submit-section">
+                        <button type="submit" class="btn-submit">Submit Application</button>
+                        <p class="terms">By submitting, you agree to our <a href="#">Terms</a> and <a href="#">Privacy
+                                Policy</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Templates</a>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

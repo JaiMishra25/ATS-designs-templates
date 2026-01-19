@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now | TechCorp Academy</title>
+    <meta name="description" content="Submit your application to join TechCorp Academy's prestigious programs">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Geometric Background -->
+    <div class="bg-geometric">
+        <div class="geo-shape geo-1"></div>
+        <div class="geo-shape geo-2"></div>
+        <div class="geo-shape geo-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+            <span class="logo-text">TechCorp Academy</span>
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#" class="active">Apply</a>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="page-badge">
+                <span>📝</span> Application Portal
+            </div>
+            <h1>Begin Your <span>Journey</span> Today</h1>
+            <p>Join thousands of successful professionals who started their career transformation with our
+                industry-leading certification programs.</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-item active">
+                <div class="progress-num">1</div>
+                <div class="progress-info">
+                    <strong>Personal Info</strong>
+                    <span>Your details</span>
+                </div>
+            </div>
+            <div class="progress-line active"></div>
+            <div class="progress-item">
+                <div class="progress-num">2</div>
+                <div class="progress-info">
+                    <strong>Course Selection</strong>
+                    <span>Choose program</span>
+                </div>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-item">
+                <div class="progress-num">3</div>
+                <div class="progress-info">
+                    <strong>Submit</strong>
+                    <span>Final review</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Application Form -->
+        <form class="form-card">
+            <!-- Personal Information -->
+            <div class="form-section">
+                <div class="section-header">
+                    <div class="section-icon">👤</div>
+                    <div>
+                        <h3>Personal Information</h3>
+                        <p>Tell us about yourself</p>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>First Name <span class="req">*</span></label>
+                        <input type="text" class="form-input" placeholder="Enter your first name">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name <span class="req">*</span></label>
+                        <input type="text" class="form-input" placeholder="Enter your last name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address <span class="req">*</span></label>
+                        <input type="email" class="form-input" placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number <span class="req">*</span></label>
+                        <input type="tel" class="form-input" placeholder="+1 (555) 000-0000">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Background -->
+            <div class="form-section">
+                <div class="section-header">
+                    <div class="section-icon">🎓</div>
+                    <div>
+                        <h3>Educational Background</h3>
+                        <p>Your qualifications and experience</p>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Highest Qualification <span class="req">*</span></label>
+                        <select class="form-input">
+                            <option value="">Select qualification</option>
+                            <option>High School Diploma</option>
+                            <option>Associate's Degree</option>
+                            <option>Bachelor's Degree</option>
+                            <option>Master's Degree</option>
+                            <option>Ph.D.</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Years of Experience</label>
+                        <select class="form-input">
+                            <option value="">Select experience</option>
+                            <option>0-1 years</option>
+                            <option>1-3 years</option>
+                            <option>3-5 years</option>
+                            <option>5-10 years</option>
+                            <option>10+ years</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course Selection -->
+            <div class="form-section">
+                <div class="section-header">
+                    <div class="section-icon">📚</div>
+                    <div>
+                        <h3>Select Your Course</h3>
+                        <p>Choose the program that fits your goals</p>
+                    </div>
+                </div>
+                <div class="course-grid">
+                    <label class="course-item">
+                        <input type="radio" name="course" value="B.Tech">
+                        <div class="course-label">
+                            <strong>B.Tech</strong>
+                            <span>4 Years</span>
+                        </div>
+                    </label>
+                    <label class="course-item">
+                        <input type="radio" name="course" value="M.Tech">
+                        <div class="course-label">
+                            <strong>M.Tech</strong>
+                            <span>2 Years</span>
+                        </div>
+                    </label>
+                    <label class="course-item">
+                        <input type="radio" name="course" value="BCA">
+                        <div class="course-label">
+                            <strong>BCA</strong>
+                            <span>3 Years</span>
+                        </div>
+                    </label>
+                    <label class="course-item">
+                        <input type="radio" name="course" value="MCA">
+                        <div class="course-label">
+                            <strong>MCA</strong>
+                            <span>2 Years</span>
+                        </div>
+                    </label>
+                    <label class="course-item">
+                        <input type="radio" name="course" value="MBA">
+                        <div class="course-label">
+                            <strong>MBA</strong>
+                            <span>2 Years</span>
+                        </div>
+                    </label>
+                    <label class="course-item">
+                        <input type="radio" name="course" value="Ph.D">
+                        <div class="course-label">
+                            <strong>Ph.D</strong>
+                            <span>3-5 Years</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Documents -->
+            <div class="form-section">
+                <div class="section-header">
+                    <div class="section-icon">📄</div>
+                    <div>
+                        <h3>Upload Resume/CV</h3>
+                        <p>Share your professional background</p>
+                    </div>
+                </div>
+                <div class="upload-area">
+                    <input type="file" accept=".pdf,.doc,.docx">
+                    <div class="upload-icon">📤</div>
+                    <div class="upload-text">
+                        <h4><span class="highlight">Click to upload</span> or drag and drop</h4>
+                        <p>PDF, DOC, or DOCX (max 10MB)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statement -->
+            <div class="form-section">
+                <div class="section-header">
+                    <div class="section-icon">✍️</div>
+                    <div>
+                        <h3>Personal Statement</h3>
+                        <p>Tell us why you're interested in this program</p>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <textarea class="form-input textarea"
+                            placeholder="Share your motivation, goals, and what you hope to achieve..."></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Footer -->
+            <div class="form-footer">
+                <label class="agreement">
+                    <input type="checkbox">
+                    I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                </label>
+                <button type="submit" class="btn-submit">
+                    Submit Application
+                    <span>→</span>
+                </button>
+            </div>
+        </form>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Designs</a>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

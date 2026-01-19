@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - TalentFlow ATS</title>
+    <meta name="description" content="Admin sign in to TalentFlow ATS">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .login-container {
+            display: flex;
+            min-height: 100vh;
+            position: relative;
+            z-index: 1;
+            align-items: center;
+        }
+
+        .login-visual {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .login-visual::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(6, 182, 212, 0.05));
+            z-index: 0;
+        }
+
+        .visual-content {
+            position: relative;
+            z-index: 1;
+            max-width: 480px;
+        }
+
+        .visual-icon {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 28px;
+            background: linear-gradient(135deg, #7c3aed, #06b6d4);
+            border-radius: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.8rem;
+            box-shadow: 0 16px 40px rgba(124, 58, 237, 0.3);
+        }
+
+        .visual-content h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            background: linear-gradient(135deg, #0f172a, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .visual-content p {
+            color: #64748b;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 36px;
+        }
+
+        .benefits-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 18px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 14px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .benefit-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(6, 182, 212, 0.15));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .benefit-text {
+            font-size: 0.95rem;
+            color: #334155;
+            font-weight: 500;
+        }
+
+        .login-form-section {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 400px;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(40px);
+            border: 1px solid rgba(124, 58, 237, 0.15);
+            border-radius: 28px;
+            padding: 44px;
+            box-shadow: 0 8px 32px rgba(124, 58, 237, 0.1);
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .login-header .logo {
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #7c3aed, #0891b2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .login-header h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+
+        .login-header p {
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        .admin-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(6, 182, 212, 0.1));
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #7c3aed;
+            margin-bottom: 16px;
+        }
+
+        .login-form .form-group {
+            margin-bottom: 22px;
+        }
+
+        .login-form .form-group label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #475569;
+            margin-bottom: 8px;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper .toggle-password {
+            position: absolute;
+            right: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #94a3b8;
+            font-size: 1rem;
+            padding: 4px;
+            transition: color 0.3s;
+        }
+
+        .input-wrapper .toggle-password:hover {
+            color: #7c3aed;
+        }
+
+        .btn-login {
+            width: 100%;
+            padding: 16px 28px;
+            background: linear-gradient(135deg, #7c3aed, #06b6d4);
+            border: none;
+            border-radius: 14px;
+            color: #fff;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-login:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 32px rgba(124, 58, 237, 0.35);
+        }
+
+        .applicant-link {
+            text-align: center;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(124, 58, 237, 0.15);
+        }
+
+        .applicant-link a {
+            color: #64748b;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .applicant-link a:hover {
+            color: #7c3aed;
+        }
+
+        @media (max-width: 1024px) {
+            .login-visual {
+                display: none;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .login-form-section {
+                padding: 20px;
+            }
+
+            .login-card {
+                padding: 28px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-animation">
+        <div class="aurora"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    <div class="login-container">
+        <div class="login-visual">
+            <div class="visual-content">
+                <div class="visual-icon">⚙️</div>
+                <h2>Recruitment Management Portal</h2>
+                <p>Access your admin dashboard to manage applicants, review candidates, and streamline your hiring
+                    process.</p>
+                <div class="benefits-list">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">👥</div>
+                        <div class="benefit-text">Review and manage all applicants</div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">📈</div>
+                        <div class="benefit-text">Track recruitment pipeline metrics</div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">📅</div>
+                        <div class="benefit-text">Schedule and coordinate interviews</div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">✅</div>
+                        <div class="benefit-text">Shortlist and approve candidates</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="login-form-section">
+            <div class="login-card">
+                <div class="login-header">
+                    <div class="logo">TalentFlow</div>
+                    <div class="admin-badge">🔐 Admin Portal</div>
+                    <h1>Admin Login</h1>
+                    <p>Sign in to access your dashboard</p>
+                </div>
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label><span>✉️</span> Admin Email</label>
+                        <input type="email" class="form-control" placeholder="admin@company.com" required
+                            id="emailInput">
+                    </div>
+                    <div class="form-group">
+                        <label><span>🔒</span> Password</label>
+                        <div class="input-wrapper">
+                            <input type="password" class="form-control" placeholder="Enter your password" required
+                                id="passwordInput">
+                            <button type="button" class="toggle-password" onclick="togglePassword()">👁️</button>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-login"><span>Access Dashboard</span><span>→</span></button>
+                </form>
+                <div class="applicant-link"><a href="login.html">← Applicant Login</a></div>
+            </div>
+        </div>
+    </div>
+    <a href="../index.html" class="back-link">← Back to Templates</a>
+    <script>
+        function togglePassword() { const p = document.getElementById('passwordInput'); const t = document.querySelector('.toggle-password'); if (p.type === 'password') { p.type = 'text'; t.textContent = '🙈'; } else { p.type = 'password'; t.textContent = '👁️'; } }
+        document.getElementById('loginForm').addEventListener('submit', function (e) { e.preventDefault(); window.location.href = 'admin-dashboard.html'; });
+    </script>
+</body>
+
+</html>

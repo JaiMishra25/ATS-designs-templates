@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Detail - Glassmorphism Aurora | ATS</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="detail.css">
+</head>
+
+<body>
+    <div class="bg-animation">
+        <div class="aurora"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <nav class="nav">
+        <div class="logo">JapanEdu ATS</div>
+        <div class="nav-links">
+            <a href="applicant-form.html">Apply</a>
+            <a href="admin-dashboard.html" class="active">Admin</a>
+            <a href="../index.html">Templates</a>
+        </div>
+    </nav>
+
+    <main class="detail-main">
+        <div class="breadcrumb">
+            <a href="admin-dashboard.html">← Back to Dashboard</a>
+        </div>
+
+        <div class="detail-grid">
+            <!-- Left Column - Profile -->
+            <div class="profile-section glass-card">
+                <div class="profile-header">
+                    <div class="profile-avatar">TY</div>
+                    <h2>Tanaka Yuki</h2>
+                    <p class="profile-email">tanaka.yuki@email.com</p>
+                    <span class="status-badge new">New Application</span>
+                </div>
+
+                <div class="profile-stats">
+                    <div class="profile-stat">
+                        <span class="stat-num">5</span>
+                        <span class="stat-txt">Years Exp</span>
+                    </div>
+                    <div class="profile-stat">
+                        <span class="stat-num">N2</span>
+                        <span class="stat-txt">Target Level</span>
+                    </div>
+                </div>
+
+                <div class="status-actions">
+                    <label>Update Status</label>
+                    <select class="form-control">
+                        <option>New</option>
+                        <option>Under Review</option>
+                        <option selected>Shortlisted</option>
+                        <option>Rejected</option>
+                    </select>
+                    <button class="btn-primary">Save Changes</button>
+                </div>
+            </div>
+
+            <!-- Right Column - Details -->
+            <div class="details-section">
+                <div class="info-card glass-card">
+                    <h3 class="card-title">Personal Information</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Full Name</span>
+                            <span class="info-value">Tanaka Yuki</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Date of Birth</span>
+                            <span class="info-value">March 15, 1995</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email Address</span>
+                            <span class="info-value">tanaka.yuki@email.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Application Date</span>
+                            <span class="info-value">January 8, 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card glass-card">
+                    <h3 class="card-title">Academic & Professional Background</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Highest Degree</span>
+                            <span class="info-value">Master's Degree in Computer Science</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Years of Experience</span>
+                            <span class="info-value">5 years</span>
+                        </div>
+                        <div class="info-item full">
+                            <span class="info-label">Preferred Course</span>
+                            <span class="info-value highlight">JLPT N2 - Upper Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card glass-card">
+                    <h3 class="card-title">Resume / CV</h3>
+                    <div class="document-preview">
+                        <div class="doc-icon">📄</div>
+                        <div class="doc-info">
+                            <span class="doc-name">Tanaka_Yuki_Resume.pdf</span>
+                            <span class="doc-size">2.4 MB • Uploaded Jan 8, 2026</span>
+                        </div>
+                        <div class="doc-actions">
+                            <button class="btn-icon-lg">👁️ View</button>
+                            <button class="btn-icon-lg primary">⬇️ Download</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card glass-card">
+                    <h3 class="card-title">Additional Notes</h3>
+                    <p class="notes-content">I have been learning Japanese for 2 years through self-study and online
+                        courses. I am very motivated to improve my language skills as I plan to relocate to Tokyo for
+                        work within the next year. My goal is to achieve JLPT N2 certification to meet the language
+                        requirements for my target position.</p>
+                </div>
+
+                <div class="action-bar">
+                    <button class="btn-secondary">🗑️ Delete</button>
+                    <button class="btn-secondary btn-action-email">📧 Send Email</button>
+                    <!-- <button class="btn-secondary btn-action-schedule">📅 Schedule Interview</button> -->
+                    <button class="btn-primary">✓ Approve & Shortlist</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Templates</a>
+</body>
+
+</html>

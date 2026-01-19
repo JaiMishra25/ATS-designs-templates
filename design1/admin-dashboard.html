@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Glassmorphism Aurora | ATS</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="bg-animation">
+        <div class="aurora"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <nav class="nav">
+        <div class="logo">JapanEdu ATS</div>
+        <div class="nav-links">
+            <a href="applicant-form.html">Apply</a>
+            <a href="#" class="active">Admin</a>
+            <a href="../index.html">Templates</a>
+        </div>
+    </nav>
+
+    <main class="dashboard-main">
+        <div class="dashboard-header">
+            <div>
+                <h1>Applicant Dashboard</h1>
+                <p>Manage and review all applications</p>
+            </div>
+            <div class="header-actions">
+                <button class="btn-secondary" onclick="exportCSV()">📥 Export CSV</button>
+                <span class="selected-info"><span id="selectedCount">0</span> selected</span>
+            </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">📊</div>
+                <div class="stat-info">
+                    <span class="stat-value">156</span>
+                    <span class="stat-label">Total Applications</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">🆕</div>
+                <div class="stat-info">
+                    <span class="stat-value">24</span>
+                    <span class="stat-label">New This Week</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #10b981, #059669);">✅</div>
+                <div class="stat-info">
+                    <span class="stat-value">89</span>
+                    <span class="stat-label">Under Review</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">⭐</div>
+                <div class="stat-info">
+                    <span class="stat-value">43</span>
+                    <span class="stat-label">Shortlisted</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters-bar glass-card">
+            <div class="search-box">
+                <span>🔍</span>
+                <input type="text" placeholder="Search by name or email...">
+            </div>
+            <select class="filter-select">
+                <option>All Degrees</option>
+                <option>High School</option>
+                <option>Bachelor's</option>
+                <option>Master's</option>
+                <option>Doctorate</option>
+            </select>
+            <select class="filter-select">
+                <option>All Courses</option>
+                <option>JLPT N5</option>
+                <option>JLPT N4</option>
+                <option>JLPT N3</option>
+                <option>JLPT N2</option>
+                <option>JLPT N1</option>
+                <option>Business Japanese</option>
+            </select>
+            <select class="filter-select">
+                <option>All Status</option>
+                <option>New</option>
+                <option>Under Review</option>
+                <option>Shortlisted</option>
+                <option>Rejected</option>
+            </select>
+        </div>
+
+        <!-- Table -->
+        <div class="table-container glass-card">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th><input type="checkbox" id="selectAll"></th>
+                        <th>Applicant</th>
+                        <th>Degree</th>
+                        <th>Experience</th>
+                        <th>Course</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr onclick="viewApplicant(1)">
+                        <td><input type="checkbox" class="row-select" onclick="event.stopPropagation()"></td>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar">TY</div>
+                                <div>
+                                    <div class="name">Tanaka Yuki</div>
+                                    <div class="email">tanaka.yuki@email.com</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>Master's</td>
+                        <td>5 years</td>
+                        <td><span class="course-tag">JLPT N2</span></td>
+                        <td><span class="status-badge new">New</span></td>
+                        <td>Jan 8, 2026</td>
+                        <td><button class="btn-icon">👁️</button><button class="btn-icon">📄</button></td>
+                    </tr>
+                    <tr onclick="viewApplicant(2)">
+                        <td><input type="checkbox" class="row-select" onclick="event.stopPropagation()"></td>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar" style="background: linear-gradient(135deg, #8b5cf6, #ec4899);">SK
+                                </div>
+                                <div>
+                                    <div class="name">Suzuki Ken</div>
+                                    <div class="email">s.ken@email.com</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>Bachelor's</td>
+                        <td>3 years</td>
+                        <td><span class="course-tag">JLPT N3</span></td>
+                        <td><span class="status-badge review">Under Review</span></td>
+                        <td>Jan 7, 2026</td>
+                        <td><button class="btn-icon">👁️</button><button class="btn-icon">📄</button></td>
+                    </tr>
+                    <tr onclick="viewApplicant(3)">
+                        <td><input type="checkbox" class="row-select" onclick="event.stopPropagation()"></td>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar" style="background: linear-gradient(135deg, #10b981, #06b6d4);">MH
+                                </div>
+                                <div>
+                                    <div class="name">Mori Hana</div>
+                                    <div class="email">mori.hana@email.com</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>Doctorate</td>
+                        <td>8 years</td>
+                        <td><span class="course-tag">Business</span></td>
+                        <td><span class="status-badge shortlisted">Shortlisted</span></td>
+                        <td>Jan 6, 2026</td>
+                        <td><button class="btn-icon">👁️</button><button class="btn-icon">📄</button></td>
+                    </tr>
+                    <tr onclick="viewApplicant(4)">
+                        <td><input type="checkbox" class="row-select" onclick="event.stopPropagation()"></td>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">NA
+                                </div>
+                                <div>
+                                    <div class="name">Nakamura Aoi</div>
+                                    <div class="email">aoi.nakamura@email.com</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>Bachelor's</td>
+                        <td>2 years</td>
+                        <td><span class="course-tag">JLPT N4</span></td>
+                        <td><span class="status-badge new">New</span></td>
+                        <td>Jan 5, 2026</td>
+                        <td><button class="btn-icon">👁️</button><button class="btn-icon">📄</button></td>
+                    </tr>
+                    <tr onclick="viewApplicant(5)">
+                        <td><input type="checkbox" class="row-select" onclick="event.stopPropagation()"></td>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar" style="background: linear-gradient(135deg, #ec4899, #8b5cf6);">YS
+                                </div>
+                                <div>
+                                    <div class="name">Yamamoto Sakura</div>
+                                    <div class="email">sakura.y@email.com</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>Master's</td>
+                        <td>6 years</td>
+                        <td><span class="course-tag">JLPT N1</span></td>
+                        <td><span class="status-badge rejected">Rejected</span></td>
+                        <td>Jan 4, 2026</td>
+                        <td><button class="btn-icon">👁️</button><button class="btn-icon">📄</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="pagination">
+                <span class="page-info">Showing 1-5 of 156 applicants</span>
+                <div class="page-controls">
+                    <button class="page-btn">←</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">...</button>
+                    <button class="page-btn">32</button>
+                    <button class="page-btn">→</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Templates</a>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

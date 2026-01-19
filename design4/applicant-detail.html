@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Detail | TechCorp Academy</title>
+    <meta name="description" content="View applicant details and manage application status">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="detail.css">
+</head>
+
+<body>
+    <!-- Geometric Background -->
+    <div class="bg-geometric">
+        <div class="geo-shape geo-1"></div>
+        <div class="geo-shape geo-2"></div>
+        <div class="geo-shape geo-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="logo">
+            <div class="logo-icon">🎓</div>
+            <span class="logo-text">TechCorp Academy</span>
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="applicant-form.html">Apply</a>
+            <a href="admin-dashboard.html" class="active">Dashboard</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Detail Content -->
+    <main class="detail-main">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <span>/</span>
+            <a href="#">Applicant Details</a>
+        </div>
+
+        <div class="detail-grid">
+            <!-- Profile Sidebar -->
+            <aside class="profile-sidebar">
+                <div class="profile-card">
+                    <div class="profile-avatar">RK</div>
+                    <h2>Rahul Kumar</h2>
+                    <p class="email">rahul.kumar@email.com</p>
+                    <span class="status-badge new">New Application</span>
+
+                    <div class="profile-stats">
+                        <div class="ps-item">
+                            <span class="ps-value">92%</span>
+                            <span class="ps-label">Complete</span>
+                        </div>
+                        <div class="ps-item">
+                            <span class="ps-value">4.5</span>
+                            <span class="ps-label">Score</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card">
+                    <h4>Update Status</h4>
+                    <select class="form-input">
+                        <option>New</option>
+                        <option>Under Review</option>
+                        <option>Shortlisted</option>
+                        <option>Rejected</option>
+                    </select>
+                    <button class="btn-save">Save Changes</button>
+                </div>
+
+                <div class="quick-actions">
+                    <h4>Quick Actions</h4>
+                    <div class="action-buttons">
+                        <button class="btn-action btn-action-email">📧 Send Email</button>
+                        <!-- <button class="btn-action btn-action-schedule">📅 Schedule Interview</button> -->
+                        <button class="btn-action danger">🗑️ Delete Application</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="detail-content">
+                <!-- Personal Information -->
+                <div class="info-card">
+                    <div class="card-header">
+                        <div class="card-icon">👤</div>
+                        <h3>Personal Information</h3>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Full Name</span>
+                            <span class="info-value">Rahul Kumar</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email Address</span>
+                            <span class="info-value">rahul.kumar@email.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Phone Number</span>
+                            <span class="info-value">+91 98765 43210</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Date of Birth</span>
+                            <span class="info-value">15 March 1999</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Details -->
+                <div class="info-card">
+                    <div class="card-header">
+                        <div class="card-icon">🎓</div>
+                        <h3>Academic Details</h3>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-item featured">
+                            <span class="info-label">Applied Course</span>
+                            <span class="info-value">B.Tech Computer Science</span>
+                        </div>
+                        <div class="info-item featured">
+                            <span class="info-label">Application Date</span>
+                            <span class="info-value">12 January 2026</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Highest Qualification</span>
+                            <span class="info-value">Higher Secondary (12th)</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Previous Score</span>
+                            <span class="info-value">92.5%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Documents -->
+                <div class="info-card">
+                    <div class="card-header">
+                        <div class="card-icon">📄</div>
+                        <h3>Uploaded Documents</h3>
+                    </div>
+                    <div class="document-box">
+                        <div class="doc-preview">
+                            <div class="doc-icon">📑</div>
+                            <div class="doc-info">
+                                <strong>Rahul_Kumar_Resume.pdf</strong>
+                                <span>2.4 MB • Uploaded 12 Jan 2026</span>
+                            </div>
+                        </div>
+                        <div class="doc-buttons">
+                            <button class="btn-outline">👁️ Preview</button>
+                            <button class="btn-primary">⬇️ Download</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Statement -->
+                <div class="info-card">
+                    <div class="card-header">
+                        <div class="card-icon">✍️</div>
+                        <h3>Personal Statement</h3>
+                    </div>
+                    <div class="notes-box">
+                        I am deeply passionate about technology and innovation. My journey in programming began in high
+                        school when I created my first website. Since then, I have been consistently building projects
+                        and learning new technologies. I believe TechCorp Academy's B.Tech program will provide me with
+                        the strong foundation I need to become a skilled software engineer. I am particularly interested
+                        in artificial intelligence and machine learning, and I hope to contribute to these fields in the
+                        future.
+                    </div>
+                </div>
+
+                <!-- Action Footer -->
+                <div class="action-footer">
+                    <button class="btn-secondary">← Back to List</button>
+                    <button class="btn-approve">✓ Approve & Shortlist</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Designs</a>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

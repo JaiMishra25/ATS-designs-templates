@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Elegance Academy</title>
+    <meta name="description" content="Manage and review applicants at Elegance Academy">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Source+Sans+Pro:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <!-- Decorative Background -->
+    <div class="bg-decor">
+        <div class="decor-circle decor-1"></div>
+        <div class="decor-circle decor-2"></div>
+        <div class="decor-circle decor-3"></div>
+        <div class="decor-line line-1"></div>
+        <div class="decor-line line-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="logo">
+            <span class="logo-mark">E</span>
+            Elegance Academy
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="applicant-form.html">Apply</a>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard-main">
+        <!-- Header -->
+        <div class="dashboard-header">
+            <div class="header-content">
+                <h1>Applicant Dashboard</h1>
+                <p>Review and manage all incoming applications with elegance</p>
+            </div>
+            <div class="header-actions">
+                <button class="btn-export">Export Report</button>
+                <div class="user-profile">
+                    <div class="user-avatar">AD</div>
+                    <span class="user-name">Administrator</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div class="stat-card primary">
+                <div class="stat-header">
+                    <div class="stat-icon">📋</div>
+                    <span class="stat-trend up">+15%</span>
+                </div>
+                <div class="stat-value">3,248</div>
+                <div class="stat-label">Total Applications</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon">🆕</div>
+                    <span class="stat-trend up">+28%</span>
+                </div>
+                <div class="stat-value">186</div>
+                <div class="stat-label">New This Week</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon">⏳</div>
+                    <span class="stat-trend down">-8%</span>
+                </div>
+                <div class="stat-value">72</div>
+                <div class="stat-label">Pending Review</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon">✅</div>
+                    <span class="stat-trend up">+22%</span>
+                </div>
+                <div class="stat-value">548</div>
+                <div class="stat-label">Shortlisted</div>
+            </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters-bar">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" class="search-input" placeholder="Search by name, email, or program...">
+            </div>
+            <select class="filter-select">
+                <option>All Programs</option>
+                <option>B.Tech</option>
+                <option>M.Tech</option>
+                <option>BCA</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+            <select class="filter-select">
+                <option>All Status</option>
+                <option>New</option>
+                <option>Under Review</option>
+                <option>Shortlisted</option>
+                <option>Rejected</option>
+            </select>
+        </div>
+
+        <!-- Data Table -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Applicant</th>
+                        <th>Program</th>
+                        <th>Applied</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr onclick="location.href='applicant-detail.html'">
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar">AS</div>
+                                <div class="applicant-info">
+                                    <strong>Ananya Sharma</strong>
+                                    <span>ananya.sharma@email.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="course-tag">MBA</span></td>
+                        <td>12 Jan 2026</td>
+                        <td><span class="status-badge new">New</span></td>
+                        <td><button class="view-btn">View Details</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar">RG</div>
+                                <div class="applicant-info">
+                                    <strong>Rohit Gupta</strong>
+                                    <span>rohit.gupta@email.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="course-tag">B.Tech</span></td>
+                        <td>11 Jan 2026</td>
+                        <td><span class="status-badge review">Under Review</span></td>
+                        <td><button class="view-btn">View Details</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar">PM</div>
+                                <div class="applicant-info">
+                                    <strong>Priya Mehta</strong>
+                                    <span>priya.mehta@email.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="course-tag">MCA</span></td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-badge short">Shortlisted</span></td>
+                        <td><button class="view-btn">View Details</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar">AK</div>
+                                <div class="applicant-info">
+                                    <strong>Arjun Kumar</strong>
+                                    <span>arjun.kumar@email.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="course-tag">M.Tech</span></td>
+                        <td>09 Jan 2026</td>
+                        <td><span class="status-badge new">New</span></td>
+                        <td><button class="view-btn">View Details</button></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="applicant-cell">
+                                <div class="avatar">SK</div>
+                                <div class="applicant-info">
+                                    <strong>Sneha Kapoor</strong>
+                                    <span>sneha.kapoor@email.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="course-tag">BCA</span></td>
+                        <td>08 Jan 2026</td>
+                        <td><span class="status-badge review">Under Review</span></td>
+                        <td><button class="view-btn">View Details</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <div class="page-info">Showing 1-5 of 186 applicants</div>
+                <div class="page-buttons">
+                    <button class="page-btn">←</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">→</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Designs</a>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

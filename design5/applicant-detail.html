@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Detail | Elegance Academy</title>
+    <meta name="description" content="View applicant details and manage their application status">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Source+Sans+Pro:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="detail.css">
+</head>
+
+<body>
+    <!-- Decorative Background -->
+    <div class="bg-decor">
+        <div class="decor-circle decor-1"></div>
+        <div class="decor-circle decor-2"></div>
+        <div class="decor-circle decor-3"></div>
+        <div class="decor-line line-1"></div>
+        <div class="decor-line line-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="logo">
+            <span class="logo-mark">E</span>
+            Elegance Academy
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="applicant-form.html">Apply</a>
+            <a href="admin-dashboard.html" class="active">Dashboard</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Detail Content -->
+    <main class="detail-main">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <span>/</span>
+            <a href="#">Applicant Profile</a>
+        </div>
+
+        <div class="detail-layout">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="profile-card">
+                    <div class="profile-avatar">AS</div>
+                    <h2>Ananya Sharma</h2>
+                    <p class="profile-email">ananya.sharma@email.com</p>
+                    <span class="status-badge new">New Application</span>
+
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">95%</span>
+                            <span class="stat-text">Complete</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">4.8</span>
+                            <span class="stat-text">Score</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-update-card">
+                    <h4>Update Status</h4>
+                    <select class="form-input">
+                        <option>New</option>
+                        <option>Under Review</option>
+                        <option>Shortlisted</option>
+                        <option>Rejected</option>
+                    </select>
+                    <button class="btn-update">Save Changes</button>
+                </div>
+
+                <div class="actions-card">
+                    <h4>Quick Actions</h4>
+                    <div class="action-list">
+                        <button class="action-btn btn-email">📧 Send Email</button>
+                        <!-- <button class="action-btn btn-schedule">📅 Schedule Interview</button> -->
+                        <button class="action-btn danger">🗑️ Delete Application</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="main-content">
+                <!-- Personal Information -->
+                <section class="info-section">
+                    <div class="section-title">
+                        <div class="section-icon">👤</div>
+                        <h3>Personal Information</h3>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-box">
+                            <span class="info-label">Full Name</span>
+                            <span class="info-value">Ananya Sharma</span>
+                        </div>
+                        <div class="info-box">
+                            <span class="info-label">Email Address</span>
+                            <span class="info-value">ananya.sharma@email.com</span>
+                        </div>
+                        <div class="info-box">
+                            <span class="info-label">Phone Number</span>
+                            <span class="info-value">+91 98765 43210</span>
+                        </div>
+                        <div class="info-box">
+                            <span class="info-label">Date of Birth</span>
+                            <span class="info-value">22 April 1998</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Academic Details -->
+                <section class="info-section">
+                    <div class="section-title">
+                        <div class="section-icon">🎓</div>
+                        <h3>Academic Details</h3>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-box highlight">
+                            <span class="info-label">Applied Program</span>
+                            <span class="info-value">MBA - Business Administration</span>
+                        </div>
+                        <div class="info-box highlight">
+                            <span class="info-label">Application Date</span>
+                            <span class="info-value">12 January 2026</span>
+                        </div>
+                        <div class="info-box">
+                            <span class="info-label">Highest Qualification</span>
+                            <span class="info-value">Bachelor's Degree (B.Com)</span>
+                        </div>
+                        <div class="info-box">
+                            <span class="info-label">Previous Score</span>
+                            <span class="info-value">88.5%</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Documents -->
+                <section class="info-section">
+                    <div class="section-title">
+                        <div class="section-icon">📄</div>
+                        <h3>Uploaded Documents</h3>
+                    </div>
+                    <div class="document-box">
+                        <div class="doc-info">
+                            <div class="doc-icon">📑</div>
+                            <div class="doc-details">
+                                <strong>Ananya_Sharma_Resume.pdf</strong>
+                                <span>2.8 MB • Uploaded 12 Jan 2026</span>
+                            </div>
+                        </div>
+                        <div class="doc-actions">
+                            <button class="btn-outline">👁️ Preview</button>
+                            <button class="btn-primary">⬇️ Download</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Personal Statement -->
+                <section class="info-section">
+                    <div class="section-title">
+                        <div class="section-icon">✍️</div>
+                        <h3>Personal Statement</h3>
+                    </div>
+                    <div class="notes-box">
+                        With a strong foundation in commerce and a passion for business strategy, I am eager to pursue
+                        an MBA at Elegance Academy. My experience as a financial analyst has given me valuable insights
+                        into market dynamics and organizational management. I believe the MBA program will equip me with
+                        the leadership skills and strategic thinking necessary to drive meaningful change in the
+                        corporate world. I am particularly drawn to Elegance Academy's emphasis on ethical business
+                        practices and its distinguished alumni network.
+                    </div>
+                </section>
+
+                <!-- Action Footer -->
+                <div class="footer-actions">
+                    <button class="btn-back">← Back to List</button>
+                    <button class="btn-approve">✓ Approve & Shortlist</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="../index.html" class="back-link">← Back to Designs</a>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
